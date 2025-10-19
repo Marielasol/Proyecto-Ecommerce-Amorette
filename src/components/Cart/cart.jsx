@@ -11,8 +11,14 @@ const Cart = () =>{
   } = useCart();
 
   if (cartItems.length === 0) {
-    return <p> El carrito está vacío.</p>;
+    return (
+    <div className="empty-cart"><p> El carrito está vacío.</p>
+    <Link to="/" className="btn2">Agregar productos</Link>
+    </div>
+    )
   }
+   
+  
 
   return (
     <section className="cart-card">
@@ -29,4 +35,5 @@ const Cart = () =>{
     </section>
   );
 }
+
 export default Cart;

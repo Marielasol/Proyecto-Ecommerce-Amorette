@@ -8,7 +8,7 @@ const { totalItems}  = useCart();
     
       <Link to="/cart" className="cart-widget" aria-label="Carrito">
       <img src={imagenes.imgCarrito} alt="Carrito de compras" width="50" />
-      {totalItems > 0 && <span className="badge">{totalItems}</span>}
+      {totalItems > 0 && <span>{totalItems}</span>}
       </Link>
     
   );

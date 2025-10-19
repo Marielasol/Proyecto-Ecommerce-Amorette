@@ -15,8 +15,7 @@ export default function ProductListContainer() {
     fetcher.then(setProducts).finally(() => setLoading(false));
   }, [categoryId]);
 
-  if (loading) return <p>Cargando productos...</p>;
-  if (!products.length) return <p>No hay productos en esta categoría.</p>;
+  
 
   
 

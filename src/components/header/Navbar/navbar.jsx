@@ -14,8 +14,8 @@ const Navbar = () => {
         </Link></div>
       <nav className="nav">
         <ul>
-          <li><Link to="/productos">Mi agenda</Link></li>
           <li><Link to="/contacto">Contacto</Link></li>
+          <li><Link to="/productos">Mi agenda</Link></li>
           <CartWidget/>
           
         </ul>

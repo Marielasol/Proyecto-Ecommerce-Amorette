@@ -18,6 +18,10 @@
   width:100px;
 }
 
+.nav{
+  margin-right: 2rem;
+}
+
 .nav ul {
   list-style: none;
   display: flex;

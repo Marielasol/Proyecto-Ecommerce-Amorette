@@ -1,8 +1,6 @@
 .cart-widget{
   cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  gap: 8px;
   transition: transform 0.3s ease;
 }
 .cart-widget:hover {
@@ -66,12 +64,34 @@ display: flex;
 }
 .btn2{
     color: #181717;
-    background-color: rgb(123, 252, 84);
+    background-color: #f7f468;
     padding: 8px 12px;
     text-decoration: none;
     font-weight: 500;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+  transition: background-color 0.3s ease;
     border: 1px solid #181717;
     border-radius: 8px;
 
+}
+.btn2:hover {
+  background-color: #6bd839;
+}
+
+
+.empty-cart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  text-align: center;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 1.5rem;
+  
 }

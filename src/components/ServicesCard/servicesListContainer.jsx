@@ -19,7 +19,7 @@ export default function ServicesListContainer() {
 
   return (
     <>
-      <h1 className="greeting">{categoryId ? ` · ${categoryId}` : ""}</h1>
+      <h1 className="greeting">{categoryId ? ` ${categoryId}` : ""}</h1>
       <ServicesList items={items} />
     </>
   );

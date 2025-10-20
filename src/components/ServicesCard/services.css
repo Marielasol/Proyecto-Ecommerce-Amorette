@@ -64,3 +64,19 @@
 .btn:hover {
   background-color: #0056b3;
 }
+.booking-card {
+  padding: 1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.calendar-section,
+.time-section {
+  margin: 1rem 0;
+}

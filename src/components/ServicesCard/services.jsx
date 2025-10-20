@@ -14,7 +14,7 @@ export  default function Services({ item }) {
       </div>
       <h3>{name}</h3>
       <p>${price}</p>
-      <button className="btn" onClick={(qty) => addToCart({ ...item, quantity: qty, collection: "services" })}>Agendar servicio</button>
+      <Link to={`/booking/${id}`} className="btn">Agendar servicio</Link>
     
     </article>
   );

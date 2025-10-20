@@ -10,7 +10,7 @@ export default function ProductList({ products }) {
           key={product.id}
           product={product}
           onAdd={(qty)=>
-          addToCart({ ...product, quantity: qty, collection: "products" })
+          addToCart({ ...product, quantity: qty, type: "product", collections: "products" })
           }
         />
       ))}

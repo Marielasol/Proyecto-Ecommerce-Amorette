@@ -8,6 +8,7 @@ import ProductListContainer from './components/ProductCard/productListContainer'
 import Footer from './components/Footer/footer';
 import Cart from './components/Cart/cart';
 import ServiceDetail from './components/ServicesCard/serviceDetail';
+import Booking from './components/booking';
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
        <Route path="/categoria/:categoryId" element={<ServicesListContainer />} />
        <Route path="/productos" element={<ProductListContainer />} />
        <Route path="/cart" element={<Cart/>}/>
+       <Route path="/booking/:id" element={<Booking />} />
       </Routes>
       <Footer/>
       </CartProvider>

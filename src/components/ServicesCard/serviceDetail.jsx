@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { getServicesById } from "../../services/firebase/services";
-import Services from "../ServicesCard/services";
+import { Link } from "react-router-dom";
 import "./services.css"
 
 export default function ServiceDetail() {
@@ -35,7 +35,7 @@ export default function ServiceDetail() {
           <p className="description">{item.description}</p>
           <div className="price-button">
           <p className="price">${item.price}</p>
-          <button className="btn">Agendar servicio</button>
+          <Link to={`/booking/${id}`} className="btn">Agendar servicio</Link>
         </div>
       </div>
 
